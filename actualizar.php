@@ -1,27 +1,40 @@
 <?php
 declare(strict_types=1);
 
-const PASTEBIN_URL = 'https://pastebin.com/jyGzF2Eb';
-const ARCHIVO_JSON = 'token.json';
+const NPOINT_URL = 'https://api.npoint.io/684b23c7a005886a7792';
+const ARCHIVO_M3U_BASE = 'lista.m3u';
+const ARCHIVO_M3U_FINAL = 'playlist.m3u';
 
-$url = str_replace('pastebin.com/', 'pastebin.com/raw/', PASTEBIN_URL);
-$m3uContent = file_get_contents($url);
-
-if ($m3uContent === false) {
-    echo "Error al leer Pastebin\n";
+// 1. Obtener el token fresco desde npoint.io
+$jsonContent = file_get_contents(NPOINT_URL);
+if ($jsonContent === false) {
+    echo "Error al conectar con npoint.io\n";
     exit(1);
 }
 
-$regex = '~https://edge-[^/\s]+?\.cvattv\.com\.ar/tok_ey\S+~';
-if (preg_match($regex, $m3uContent, $matches)) {
-    $token = $matches[0];
-    if (($posLive = strpos($token, '/live')) !== false) {
-        $token = substr($token, 0, $posLive);
-    }
-    $payload = ['tokenFlow' => $token];
-    file_put_contents(ARCHIVO_JSON, json_encode($payload, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE));
-    echo "Token actualizado: " . $token . "\n";
-} else {
-    echo "No se encontró el token\n";
+$data = json_decode($jsonContent, true);
+$nuevoToken = $data['tokenFlow'] ?? null;
+
+if (!$nuevoToken) {
+    echo "No se encontró 'tokenFlow' en el JSON de npoint\n";
     exit(1);
 }
+
+// 2. Leer la lista M3U base
+if (!file_exists(ARCHIVO_M3U_BASE)) {
+    echo "No se encontró el archivo base lista.m3u\n";
+    exit(1);
+}
+
+$m3uContent = file_get_contents(ARCHIVO_M3U_BASE);
+
+// 3. Reemplazar el dominio+token viejo antes de /live por el nuevo de npoint
+$m3uActualizado = preg_replace(
+    '~https://edge-[^/\s]+?\.cvattv\.com\.ar/tok_ey[^/\s]+~',
+    $nuevoToken,
+    $m3uContent
+);
+
+// 4. Guardar la lista final
+file_put_contents(ARCHIVO_M3U_FINAL, $m3uActualizado);
+echo "Lista M3U actualizada con éxito: " . $nuevoToken . "\n";
