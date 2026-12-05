@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 const NPOINT_URL = 'https://api.npoint.io/684b23c7a005886a7792';
-const ARCHIVO_M3U_BASE = 'lista.m3u';
+const ARCHIVO_M3U_BASE = 'fc.m3u';
 const ARCHIVO_M3U_FINAL = 'playlist.m3u';
 
 // 1. Obtener el token fresco desde npoint.io
