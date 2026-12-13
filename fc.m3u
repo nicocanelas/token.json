@@ -1616,7 +1616,7 @@ https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.e
 
 
 
-#EXTINF:-1 tvg-id="InvestigationDiscovery.ar" tvg-logo="https://raw.githubusercontent.com/masterentertainment/listas/refs/heads/main/logos/DSID.png" group-title="Novelas + Variedades",Discovery ID 
+#EXTINF:-1 tvg-id="DISCOVERYID.uy" tvg-logo="https://raw.githubusercontent.com/masterentertainment/listas/refs/heads/main/logos/DSID.png" group-title="Novelas + Variedades",Discovery ID 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key={"2a6094881a1486dc8a3efe6be9f22017":"ddb8613a5a749a93d9bbc44559298de0"}
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
@@ -1734,7 +1734,7 @@ https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.e
 
 
 
-#EXTINF:-1 tvg-id="NationalGeographic.ar" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/cultura/CHnatgeo.png" group-title="Novelas + Variedades",National Geographic 
+#EXTINF:-1 tvg-id="NATGEO.uy" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/cultura/CHnatgeo.png" group-title="Novelas + Variedades",National Geographic 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=73735c1740464c99cca3ffb450c15811:b9241d083c902fa615e4f780081ae926
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
@@ -1770,7 +1770,7 @@ https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.e
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
 https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk0MDY0OTk4Iiwic2lwIjoiMTgxLjE2Ni4xNzguMTUwIiwicGF0aCI6Ii9saXZlL2M3ZWRzL1RvZG9Ob3RpY2lhcy9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMDFjNWQ3YzhiOTU5YWE3YSIsInNlc3Npb25faWQiOiJhZDFiZjIyM2JiYmJlZjhiZmNmZjg5YTE5ZWE3ZGEwYi0xNzkzODkyMTk4LTM5NiIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyNzU4MTcwLS1mbG93Ojk5OTkwMDAwMjc1ODE3MDpQIiwiZGV2aWNlX2lkIjoiYWQxYmYyMjNiYmJiZWY4YmZjZmY4OWExOWVhN2RhMGIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0MyIsInNvdXJjZXMiOlsxMDUsODUsMTQ0LDIxMCw4Niw4OF19.IbX99ngY9zB0tnYGkHGkD2xqAKwlH2oZgxcjD2cv6yVfppfem1x-9bjiCQL5u0p2u4P6yT9f7tw1E9Y4TQQ_Rg==/live/c6eds/MTV_HD/SA_Live_dash_enc/MTV_HD.mpd
 
-#EXTINF:-1 tvg-id="QuieroMusica.ar" tvg-logo="https://i.imgur.com/QiRfiSa.png" group-title="Música",Quiero Musica
+#EXTINF:-1 tvg-id="Quiero.uy" tvg-logo="https://i.imgur.com/QiRfiSa.png" group-title="Música",Quiero Musica
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=b650f8342cb564426d68304411bbfe8b:91c659df1f76ccc54ccd865517824e34
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
