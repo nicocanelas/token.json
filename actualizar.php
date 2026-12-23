@@ -1,40 +1,76 @@
 <?php
-declare(strict_types=1);
+$url = 'https://api.npoint.io/e3487c9f19048fbf0b5c';
+$template = 'fc.m3u';
+$output = 'playlist.m3u';
 
-const NPOINT_URL = 'https://api.npoint.io/684b23c7a005886a7792';
-const ARCHIVO_M3U_BASE = 'fc.m3u';
-const ARCHIVO_M3U_FINAL = 'playlist.m3u';
+// 1. Descargar el JSON
+$ch = curl_init($url);
+curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+curl_setopt($ch, CURLOPT_TIMEOUT, 15);
+curl_setopt($ch, CURLOPT_USERAGENT, 'GitHub-Action-Updater');
+$raw = curl_exec($ch);
+$httpCode = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+curl_close($ch);
 
-// 1. Obtener el token fresco desde npoint.io
-$jsonContent = file_get_contents(NPOINT_URL);
-if ($jsonContent === false) {
-    echo "Error al conectar con npoint.io\n";
+if ($httpCode !== 200 || !$raw) {
+    fwrite(STDERR, "Error al leer npoint (HTTP $httpCode)\n");
+    exit(0);
+}
+
+$items = json_decode($raw, true);
+if (json_last_error() !== JSON_ERROR_NONE || !is_array($items) || empty($items)) {
+    fwrite(STDERR, "JSON incompleto o inválido (" . json_last_error_msg() . ")\n");
+    exit(0);
+}
+
+// 2. Tomar el último elemento del array y limpiar restos
+$ultimo = end($items);
+if (!is_string($ultimo)) {
+    fwrite(STDERR, "El último elemento no es un string\n");
+    exit(0);
+}
+
+$nuevoToken = trim($ultimo, " \t\n\r\0\x0B[]\"'");
+
+// 3. Validación básica de URL y estructura JWT
+if (strpos($nuevoToken, 'http') !== 0 || strpos($nuevoToken, '/tok_') === false) {
+    fwrite(STDERR, "Token inválido o sin /tok_\n");
+    exit(0);
+}
+
+$tokPart = substr($nuevoToken, strpos($nuevoToken, '/tok_') + 5);
+$tokPart = preg_split('#[/?\s]#', $tokPart)[0];
+$jwtParts = explode('.', $tokPart);
+if (count($jwtParts) !== 3 || strlen($jwtParts[2]) < 20) {
+    fwrite(STDERR, "Token truncado o firma incompleta\n");
+    exit(0);
+}
+
+echo "Último token tomado: " . substr($nuevoToken, 0, 70) . "...\n";
+
+// 4. Reemplazar en fc.m3u
+$contenido = file_get_contents($template);
+if ($contenido === false) {
+    fwrite(STDERR, "No se pudo leer $template\n");
     exit(1);
 }
 
-$data = json_decode($jsonContent, true);
-$nuevoToken = $data['tokenFlow'] ?? null;
-
-if (!$nuevoToken) {
-    echo "No se encontró 'tokenFlow' en el JSON de npoint\n";
-    exit(1);
-}
-
-// 2. Leer la lista M3U base
-if (!file_exists(ARCHIVO_M3U_BASE)) {
-    echo "No se encontró el archivo base lista.m3u\n";
-    exit(1);
-}
-
-$m3uContent = file_get_contents(ARCHIVO_M3U_BASE);
-
-// 3. Reemplazar el dominio+token viejo antes de /live por el nuevo de npoint
-$m3uActualizado = preg_replace(
-    '~https://edge-[^/\s]+?\.cvattv\.com\.ar/tok_ey[^/\s]+~',
+$nuevoContenido = preg_replace(
+    '#https://[^/\s"\']+\.cvattv\.com\.ar/tok_[^/\s"\'\]]+#',
     $nuevoToken,
-    $m3uContent
+    $contenido
 );
 
-// 4. Guardar la lista final
-file_put_contents(ARCHIVO_M3U_FINAL, $m3uActualizado);
-echo "Lista M3U actualizada con éxito: " . $nuevoToken . "\n";
+if ($nuevoContenido === null || $nuevoContenido === $contenido) {
+    echo "No hubo coincidencias para reemplazar en $template.\n";
+    exit(0);
+}
+
+// 5. Guardar solo si cambió
+$actual = file_exists($output) ? file_get_contents($output) : '';
+if ($actual !== $nuevoContenido) {
+    file_put_contents($output, $nuevoContenido);
+    echo "playlist.m3u actualizado correctamente.\n";
+} else {
+    echo "playlist.m3u ya tenía este último token.\n";
+}
