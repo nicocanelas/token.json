@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/Puticastillo/EPGCL/refs/heads/main/smithers/guia-de-programacion.xml,https://www.open-epg.com/files/uruguay.xml,https://www.open-epg.com/files/argentina.xml"
+#EXTM3U url-tvg="https://raw.githubusercontent.com/Puticastillo/EPGCL/refs/heads/main/smithers/guia-de-programacion.xml,https://www.open-epg.com/files/uruguay.xml,https://www.open-epg.com/files/argentina.xml,https://www.open-epg.com/files/argentina1.xml"
  
 Nacional
  
@@ -147,7 +147,7 @@ https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.e
 https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk0MDY0OTk4Iiwic2lwIjoiMTgxLjE2Ni4xNzguMTUwIiwicGF0aCI6Ii9saXZlL2M3ZWRzL1RvZG9Ob3RpY2lhcy9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMDFjNWQ3YzhiOTU5YWE3YSIsInNlc3Npb25faWQiOiJhZDFiZjIyM2JiYmJlZjhiZmNmZjg5YTE5ZWE3ZGEwYi0xNzkzODkyMTk4LTM5NiIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyNzU4MTcwLS1mbG93Ojk5OTkwMDAwMjc1ODE3MDpQIiwiZGV2aWNlX2lkIjoiYWQxYmYyMjNiYmJiZWY4YmZjZmY4OWExOWVhN2RhMGIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0MyIsInNvdXJjZXMiOlsxMDUsODUsMTQ0LDIxMCw4Niw4OF19.IbX99ngY9zB0tnYGkHGkD2xqAKwlH2oZgxcjD2cv6yVfppfem1x-9bjiCQL5u0p2u4P6yT9f7tw1E9Y4TQQ_Rg==/live/c6eds/Metro/SA_Live_dash_enc/Metro.mpd
 
 
-#EXTINF:-1 tvg-id="Ar12.ar" tvg-name="AR|12" tvg-logo="https://i.imgur.com/PrGai9i.png" group-title="Nacional",AR|12 
+#EXTINF:-1 tvg-id="IP noticias.ar" tvg-logo="https://i.imgur.com/PrGai9i.png" group-title="Nacional",AR|12 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key={"723d8d918d61cee1f708ec849b6498a2":"b4b48cfccc1cddcc73bc7a7df46cb531"}
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
@@ -177,7 +177,7 @@ https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.e
 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key={"71c9374566b0b5517083bc923175969a":"56292911445ae704f390669ec5d7faa7"}
-#EXTINF:-1 tvg-id="KZO.ar" tvg-logo="https://cdn.bo.flow.com.ar/images/content//228/228/h0sFN_bK9VXxjOK-Ko1k3w?tags=CH_LOGO" group-title="Nacional",KZO 
+#EXTINF:-1 tvg-id="KZO.uy" tvg-logo="https://cdn.bo.flow.com.ar/images/content//228/228/h0sFN_bK9VXxjOK-Ko1k3w?tags=CH_LOGO" group-title="Nacional",KZO 
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
 https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk0MDY0OTk4Iiwic2lwIjoiMTgxLjE2Ni4xNzguMTUwIiwicGF0aCI6Ii9saXZlL2M3ZWRzL1RvZG9Ob3RpY2lhcy9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMDFjNWQ3YzhiOTU5YWE3YSIsInNlc3Npb25faWQiOiJhZDFiZjIyM2JiYmJlZjhiZmNmZjg5YTE5ZWE3ZGEwYi0xNzkzODkyMTk4LTM5NiIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyNzU4MTcwLS1mbG93Ojk5OTkwMDAwMjc1ODE3MDpQIiwiZGV2aWNlX2lkIjoiYWQxYmYyMjNiYmJiZWY4YmZjZmY4OWExOWVhN2RhMGIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0MyIsInNvdXJjZXMiOlsxMDUsODUsMTQ0LDIxMCw4Niw4OF19.IbX99ngY9zB0tnYGkHGkD2xqAKwlH2oZgxcjD2cv6yVfppfem1x-9bjiCQL5u0p2u4P6yT9f7tw1E9Y4TQQ_Rg==/live/c6eds/KZO/SA_Live_dash_enc/KZO.mpd
@@ -407,7 +407,7 @@ https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.e
 #KODIPROP:inputstream.adaptive.license_key=9fb56301bc7687baf0b1a61def9a007a:947d2294ba67256827e8e97f267e71e0
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
-#EXTINF:-1 tvg-id="0404" tvg-logo="https://i.postimg.cc/WbsZGtb2/Fondo_Oscuro.png" group-title="Pack Fútbol Argentino", TNT Sports Premium HD
+#EXTINF:-1 tvg-id="TNT SPORTS PREMIUM.ar" tvg-logo="https://i.postimg.cc/WbsZGtb2/Fondo_Oscuro.png" group-title="Pack Fútbol Argentino", TNT Sports Premium HD
 https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk0MDY0OTk4Iiwic2lwIjoiMTgxLjE2Ni4xNzguMTUwIiwicGF0aCI6Ii9saXZlL2M3ZWRzL1RvZG9Ob3RpY2lhcy9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMDFjNWQ3YzhiOTU5YWE3YSIsInNlc3Npb25faWQiOiJhZDFiZjIyM2JiYmJlZjhiZmNmZjg5YTE5ZWE3ZGEwYi0xNzkzODkyMTk4LTM5NiIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyNzU4MTcwLS1mbG93Ojk5OTkwMDAwMjc1ODE3MDpQIiwiZGV2aWNlX2lkIjoiYWQxYmYyMjNiYmJiZWY4YmZjZmY4OWExOWVhN2RhMGIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0MyIsInNvdXJjZXMiOlsxMDUsODUsMTQ0LDIxMCw4Niw4OF19.IbX99ngY9zB0tnYGkHGkD2xqAKwlH2oZgxcjD2cv6yVfppfem1x-9bjiCQL5u0p2u4P6yT9f7tw1E9Y4TQQ_Rg==/live/c6eds/TNT_Sports_HD/SA_Live_dash_enc/TNT_Sports_HD.mpd
 
 
@@ -422,9 +422,18 @@ https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.e
 #KODIPROP:inputstream.adaptive.license_key=c502892e037a9f34827147b2b24e42cf:2531bd34bec6c0e8fa4e07aedb261ade
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
-#EXTINF:-1 tvg-id="1418" tvg-logo="https://i.imgur.com/V3drnip.png" group-title="Pack Fútbol Argentino", ESPN Premium HD
+#EXTINF:-1 tvg-id="ESPN PREMIUM.ar" tvg-logo="https://i.imgur.com/V3drnip.png" group-title="Pack Fútbol Argentino", ESPN Premium HD
 https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk0MDY0OTk4Iiwic2lwIjoiMTgxLjE2Ni4xNzguMTUwIiwicGF0aCI6Ii9saXZlL2M3ZWRzL1RvZG9Ob3RpY2lhcy9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMDFjNWQ3YzhiOTU5YWE3YSIsInNlc3Npb25faWQiOiJhZDFiZjIyM2JiYmJlZjhiZmNmZjg5YTE5ZWE3ZGEwYi0xNzkzODkyMTk4LTM5NiIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyNzU4MTcwLS1mbG93Ojk5OTkwMDAwMjc1ODE3MDpQIiwiZGV2aWNlX2lkIjoiYWQxYmYyMjNiYmJiZWY4YmZjZmY4OWExOWVhN2RhMGIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0MyIsInNvdXJjZXMiOlsxMDUsODUsMTQ0LDIxMCw4Niw4OF19.IbX99ngY9zB0tnYGkHGkD2xqAKwlH2oZgxcjD2cv6yVfppfem1x-9bjiCQL5u0p2u4P6yT9f7tw1E9Y4TQQ_Rg==/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_dash_enc/Fox_Sports_Premiun_HD.mpd
 
+#EXTINF:-1 tvg-id="EspnPremium.ar" tvg-logo="https://i.imgur.com/V3drnip.png" group-title="Pack Fútbol Argentino", ESPN Premium (Directv)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?key=2ae69caee7faa250db2fe68fa392acbb&keyid=8b776e0e12743e03908e18c6e7facdba
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=dgo%2F4.48.0%20%28Android%3B%20Android%207.1.2%3B%20Asus%3B%20ASUS_Z01QD%29%20ExoPlayer%2F2.19.1&Origin=https%3A%2F%2Fandroid_mobile.directvgo.com
+#EXTVLCOPT:http-user-agent=dgo/4.48.0 (Android; Android 7.1.2; Asus; ASUS_Z01QD) ExoPlayer/2.19.1
+#EXTVLCOPT:http-origin=https://android_mobile.directvgo.com
+https://a1a94f111d4d447388813be4b2667069.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1125/1125_ESPN_PREMIUM_ARG_DASH/manifest.mpd
 
 Deportes
 
@@ -439,6 +448,16 @@ Deportes
 https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk0MDY0OTk4Iiwic2lwIjoiMTgxLjE2Ni4xNzguMTUwIiwicGF0aCI6Ii9saXZlL2M3ZWRzL1RvZG9Ob3RpY2lhcy9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMDFjNWQ3YzhiOTU5YWE3YSIsInNlc3Npb25faWQiOiJhZDFiZjIyM2JiYmJlZjhiZmNmZjg5YTE5ZWE3ZGEwYi0xNzkzODkyMTk4LTM5NiIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyNzU4MTcwLS1mbG93Ojk5OTkwMDAwMjc1ODE3MDpQIiwiZGV2aWNlX2lkIjoiYWQxYmYyMjNiYmJiZWY4YmZjZmY4OWExOWVhN2RhMGIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0MyIsInNvdXJjZXMiOlsxMDUsODUsMTQ0LDIxMCw4Niw4OF19.IbX99ngY9zB0tnYGkHGkD2xqAKwlH2oZgxcjD2cv6yVfppfem1x-9bjiCQL5u0p2u4P6yT9f7tw1E9Y4TQQ_Rg==/live/c3eds/ESPN2HD/SA_Live_dash_enc/ESPN2HD.mpd
 
 
+#EXTINF:-1 tvg-id="Espn.ar" tvg-logo="https://i.imgur.com/PxI49df.png" group-title="Deportes",ESPN (Directv)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?key=bc68305fdf7067d9e23785374dedc145&keyid=606d3b409c063e56b5e2be3ea2226080
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=dgo%2F4.48.0%20%28Android%3B%20Android%207.1.2%3B%20Asus%3B%20ASUS_Z01QD%29%20ExoPlayer%2F2.19.1&Origin=https%3A%2F%2Fandroid_mobile.directvgo.com
+#EXTVLCOPT:http-user-agent=dgo/4.48.0 (Android; Android 7.1.2; Asus; ASUS_Z01QD) ExoPlayer/2.19.1
+#EXTVLCOPT:http-origin=https://android_mobile.directvgo.com
+https://a19095b072504a86808dd0be541a700f.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1104/1104_ESPN_ARGENTINA_HD_DASH/manifest.mpd
+
 #EXTINF:-1 tvg-id="Espn2.ar" tvg-logo="https://i.imgur.com/cC0nvaN.png" group-title="Deportes",ESPN 2 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key={"e6eab53cf8ea962b999c59c298596a65":"10c103ae76f99620d66fa75f2c03302a"}
@@ -446,7 +465,15 @@ https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.e
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
 https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk0MDY0OTk4Iiwic2lwIjoiMTgxLjE2Ni4xNzguMTUwIiwicGF0aCI6Ii9saXZlL2M3ZWRzL1RvZG9Ob3RpY2lhcy9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMDFjNWQ3YzhiOTU5YWE3YSIsInNlc3Npb25faWQiOiJhZDFiZjIyM2JiYmJlZjhiZmNmZjg5YTE5ZWE3ZGEwYi0xNzkzODkyMTk4LTM5NiIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyNzU4MTcwLS1mbG93Ojk5OTkwMDAwMjc1ODE3MDpQIiwiZGV2aWNlX2lkIjoiYWQxYmYyMjNiYmJiZWY4YmZjZmY4OWExOWVhN2RhMGIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0MyIsInNvdXJjZXMiOlsxMDUsODUsMTQ0LDIxMCw4Niw4OF19.IbX99ngY9zB0tnYGkHGkD2xqAKwlH2oZgxcjD2cv6yVfppfem1x-9bjiCQL5u0p2u4P6yT9f7tw1E9Y4TQQ_Rg==/live/c6eds/ESPN2_Arg/SA_Live_dash_enc/ESPN2_Arg.mpd
 
-
+#EXTINF:-1 tvg-id="Espn2.ar" tvg-logo="https://i.imgur.com/cC0nvaN.png" group-title="Deportes",ESPN 2 (Directv)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?key=d821b4e4a794e59e20ac7af2d6949cba&keyid=072a47b89c20350081005d0ee251155e
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=dgo%2F4.48.0%20%28Android%3B%20Android%207.1.2%3B%20Asus%3B%20ASUS_Z01QD%29%20ExoPlayer%2F2.19.1&Origin=https%3A%2F%2Fandroid_mobile.directvgo.com
+#EXTVLCOPT:http-user-agent=dgo/4.48.0 (Android; Android 7.1.2; Asus; ASUS_Z01QD) ExoPlayer/2.19.1
+#EXTVLCOPT:http-origin=https://android_mobile.directvgo.com
+https://880d93e46e2d42dd93f33ac20fe9a646.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1099/1099_ESPN_2_ARGENTINA_DASH/manifest.mpd
 
 #EXTINF:-1 tvg-id="Espn3.ar" tvg-logo="https://i.imgur.com/xzec7EA.png" group-title="Deportes",ESPN 3 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -455,7 +482,25 @@ https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.e
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
 https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk0MDY0OTk4Iiwic2lwIjoiMTgxLjE2Ni4xNzguMTUwIiwicGF0aCI6Ii9saXZlL2M3ZWRzL1RvZG9Ob3RpY2lhcy9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMDFjNWQ3YzhiOTU5YWE3YSIsInNlc3Npb25faWQiOiJhZDFiZjIyM2JiYmJlZjhiZmNmZjg5YTE5ZWE3ZGEwYi0xNzkzODkyMTk4LTM5NiIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyNzU4MTcwLS1mbG93Ojk5OTkwMDAwMjc1ODE3MDpQIiwiZGV2aWNlX2lkIjoiYWQxYmYyMjNiYmJiZWY4YmZjZmY4OWExOWVhN2RhMGIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0MyIsInNvdXJjZXMiOlsxMDUsODUsMTQ0LDIxMCw4Niw4OF19.IbX99ngY9zB0tnYGkHGkD2xqAKwlH2oZgxcjD2cv6yVfppfem1x-9bjiCQL5u0p2u4P6yT9f7tw1E9Y4TQQ_Rg==/live/c3eds/ESPN3/SA_Live_dash_enc/ESPN3.mpd
 
+#EXTINF:-1 tvg-id="Espn3.ar" tvg-logo="https://i.imgur.com/xzec7EA.png" group-title="Deportes",ESPN 3 (Directv)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?key=d7ea84a53061f1523c60cb6c4bf78e79&keyid=06715229b8493b7398e84e2fdba1d880
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=dgo%2F4.48.0%20%28Android%3B%20Android%207.1.2%3B%20Asus%3B%20ASUS_Z01QD%29%20ExoPlayer%2F2.19.1&Origin=https%3A%2F%2Fandroid_mobile.directvgo.com
+#EXTVLCOPT:http-user-agent=dgo/4.48.0 (Android; Android 7.1.2; Asus; ASUS_Z01QD) ExoPlayer/2.19.1
+#EXTVLCOPT:http-origin=https://android_mobile.directvgo.com
+https://a1e60c26d2ae49198ea177161fdedf3f.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1103/1103_ESPN_3_SUR_DASH/manifest.mpd
 
+#EXTINF:-1 tvg-id="ESPN3.uy" tvg-logo="https://i.imgur.com/xzec7EA.png" group-title="Deportes",ESPN 3 Andina
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?key=3ff370cd3b42847081456488d902b160&keyid=6c415e76814b3428aa873ddc2114b2ca
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=dgo%2F4.48.0%20%28Android%3B%20Android%207.1.2%3B%20Asus%3B%20ASUS_Z01QD%29%20ExoPlayer%2F2.19.1&Origin=https%3A%2F%2Fandroid_mobile.directvgo.com
+#EXTVLCOPT:http-user-agent=dgo/4.48.0 (Android; Android 7.1.2; Asus; ASUS_Z01QD) ExoPlayer/2.19.1
+#EXTVLCOPT:http-origin=https://android_mobile.directvgo.com
+https://f648185a3ca04006a528cda76d1e64e8.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1102/1102_ESPN_3_ANDINA_DASH/manifest.mpd
 
 #EXTINF:-1 tvg-id="Espn4.ar" tvg-logo="https://i.imgur.com/htxrkdx.png" group-title="Deportes",ESPN 4 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -825,6 +870,18 @@ http://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/ud6bnhthpj/out/v1/26
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/selvanegra/results.php?key=afad49d20eb39670e93e371c1d669921&keyid=f8b207c10f3f76aeba32a360ec52b9e4
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3gg2jnixjn/out/v1/e1840e01f3f14563b66bbb944d5cc54c/cenc.mpd|User-Agent=AivAndroidPlayer/1.0 (AndroidDevice)&Referer=https://www.primevideo.com/
+
+#EXTINF:-1 tvg-id="2432" tvg-logo="https://i.imgur.com/d5YSyOc.png" group-title="Deportes",Dsports 2 🇨🇴
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=010b4fa338184f52a712121ad62ae9b4:e310bad2a570b60f7799e2aa0fb33a71
+https://prope79d3g55.airspace-cdn.cbsivideo.com/out/v1/faa5cf8cb19e4de99417df05a463f9d5/manifest.mpd
+
+#EXTINF:-1 tvg-id="1433" tvg-logo="https://i.imgur.com/433GM91.jpeg" group-title="Deportes",Dsports + 🇨🇴
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=41121cea7a3d49a78c9496d1b0d919e4:de048d4c2870b8d53961aaeac1804947
+https://prope9660ag6.airspace-cdn.cbsivideo.com/out/v1/a634dbd5b8474f38b38a8ce37dd77b50/manifest.mpd
 
 #EXTINF:-1 tvg-id="0440" tvg-logo="https://i.ibb.co/qkfX5Wc/FOX-Deportes.png" group-title="Deportes",FOX Deportes
 #EXTVLCOPT:http-user-agent=AivAndroidPlayer/1.0 (AndroidDevice)
@@ -1365,14 +1422,14 @@ HBO + Universal
 
 
 
-#EXTINF:-1 tvg-id="HBO.ar" tvg-logo="https://i.ibb.co/VjjgVWW/hbo.png" group-title="HBO + Universal",HBO FHD
+#EXTINF:-1 tvg-id="HBO.uy" tvg-logo="https://i.ibb.co/VjjgVWW/hbo.png" group-title="HBO + Universal",HBO FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"b059cdbfc787a32f57fbcb6e52dbc0a0":"50648d7806624eb8d53fb2aecc8b1af1"}
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
 https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk0MDY0OTk4Iiwic2lwIjoiMTgxLjE2Ni4xNzguMTUwIiwicGF0aCI6Ii9saXZlL2M3ZWRzL1RvZG9Ob3RpY2lhcy9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMDFjNWQ3YzhiOTU5YWE3YSIsInNlc3Npb25faWQiOiJhZDFiZjIyM2JiYmJlZjhiZmNmZjg5YTE5ZWE3ZGEwYi0xNzkzODkyMTk4LTM5NiIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyNzU4MTcwLS1mbG93Ojk5OTkwMDAwMjc1ODE3MDpQIiwiZGV2aWNlX2lkIjoiYWQxYmYyMjNiYmJiZWY4YmZjZmY4OWExOWVhN2RhMGIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0MyIsInNvdXJjZXMiOlsxMDUsODUsMTQ0LDIxMCw4Niw4OF19.IbX99ngY9zB0tnYGkHGkD2xqAKwlH2oZgxcjD2cv6yVfppfem1x-9bjiCQL5u0p2u4P6yT9f7tw1E9Y4TQQ_Rg==/live/c4eds/HBOHD/SA_Live_dash_enc_wl/HBOHD.mpd
 
-#EXTINF:-1 tvg-id="HBO.ar" tvg-logo="https://i.ibb.co/VjjgVWW/hbo.png" group-title="HBO + Universal",HBO 
+#EXTINF:-1 tvg-id="HBO.uy" tvg-logo="https://i.ibb.co/VjjgVWW/hbo.png" group-title="HBO + Universal",HBO 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"b059cdbfc787a32f57fbcb6e52dbc0a0":"50648d7806624eb8d53fb2aecc8b1af1"}
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
@@ -1571,6 +1628,14 @@ https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.e
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
 https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk0MDY0OTk4Iiwic2lwIjoiMTgxLjE2Ni4xNzguMTUwIiwicGF0aCI6Ii9saXZlL2M3ZWRzL1RvZG9Ob3RpY2lhcy9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMDFjNWQ3YzhiOTU5YWE3YSIsInNlc3Npb25faWQiOiJhZDFiZjIyM2JiYmJlZjhiZmNmZjg5YTE5ZWE3ZGEwYi0xNzkzODkyMTk4LTM5NiIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyNzU4MTcwLS1mbG93Ojk5OTkwMDAwMjc1ODE3MDpQIiwiZGV2aWNlX2lkIjoiYWQxYmYyMjNiYmJiZWY4YmZjZmY4OWExOWVhN2RhMGIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0MyIsInNvdXJjZXMiOlsxMDUsODUsMTQ0LDIxMCw4Niw4OF19.IbX99ngY9zB0tnYGkHGkD2xqAKwlH2oZgxcjD2cv6yVfppfem1x-9bjiCQL5u0p2u4P6yT9f7tw1E9Y4TQQ_Rg==/live/c6eds/Telenovelas/SA_Live_dash_enc/Telenovelas.mpd
+
+#EXTINF:-1 tvg-id="Knino.ar" tvg-logo="https://i.imgur.com/sADBw7d.png" group-title="Novelas + Variedades",KNino
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key={"fd724e4ac0acfb69caf1e8f97f359de9":"ba7b00c67ca4771b7eccfdb8ea870315"}
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
+#KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
+https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk0MDY0OTk4Iiwic2lwIjoiMTgxLjE2Ni4xNzguMTUwIiwicGF0aCI6Ii9saXZlL2M3ZWRzL1RvZG9Ob3RpY2lhcy9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMDFjNWQ3YzhiOTU5YWE3YSIsInNlc3Npb25faWQiOiJhZDFiZjIyM2JiYmJlZjhiZmNmZjg5YTE5ZWE3ZGEwYi0xNzkzODkyMTk4LTM5NiIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyNzU4MTcwLS1mbG93Ojk5OTkwMDAwMjc1ODE3MDpQIiwiZGV2aWNlX2lkIjoiYWQxYmYyMjNiYmJiZWY4YmZjZmY4OWExOWVhN2RhMGIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0MyIsInNvdXJjZXMiOlsxMDUsODUsMTQ0LDIxMCw4Niw4OF19.IbX99ngY9zB0tnYGkHGkD2xqAKwlH2oZgxcjD2cv6yVfppfem1x-9bjiCQL5u0p2u4P6yT9f7tw1E9Y4TQQ_Rg==/live/c4eds/Knino/SA_Live_dash_enc/Knino.mpd
+
 
 #EXTINF:-1 tvg-id="AnimalPlanet.ar" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/cultura/CHanimalplanet.png" group-title="Novelas + Variedades",Animal Planet 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
