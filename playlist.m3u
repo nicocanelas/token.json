@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/Puticastillo/EPGCL/refs/heads/main/smithers/guia-de-programacion.xml,https://www.open-epg.com/files/uruguay.xml,https://www.open-epg.com/files/argentina.xml,https://www.open-epg.com/files/argentina1.xml"
+#EXTM3U url-tvg="https://raw.githubusercontent.com/Puticastillo/EPGCL/refs/heads/main/smithers/guia-de-programacion.xml,https://www.open-epg.com/files/uruguay.xml,https://www.open-epg.com/files/argentina.xml"
  
 Nacional
  
@@ -407,7 +407,7 @@ https://edge-live01-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.ey
 #KODIPROP:inputstream.adaptive.license_key=9fb56301bc7687baf0b1a61def9a007a:947d2294ba67256827e8e97f267e71e0
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
-#EXTINF:-1 tvg-id="TNT SPORTS PREMIUM.ar" tvg-logo="https://i.postimg.cc/WbsZGtb2/Fondo_Oscuro.png" group-title="Pack Fútbol Argentino", TNT Sports Premium HD
+#EXTINF:-1 tvg-id="TNTSportsPremium.ar" tvg-logo="https://i.postimg.cc/WbsZGtb2/Fondo_Oscuro.png" group-title="Pack Fútbol Argentino", TNT Sports Premium HD
 https://edge-live01-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4NDMxNDQyIiwic2lwIjoiMTgxLjEyNC4xMjguMTQ3IiwicGF0aCI6Ii9saXZlL2MzZWRzL0VTUE4zL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiJhZjIzZWZkMGZmYTYxMTkwIiwic2Vzc2lvbl9pZCI6Ijk4NDg4NWIzMGVlZWNlOTdkMWI3M2NmNDQ4YzdiYTAwLTE3OTgyNTg2NDMtMjc1IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDE4NjYyNDUtLWZsb3c6OTk5OTAwMDAxODY2MjQ1OlAiLCJkZXZpY2VfaWQiOiI5ODQ4ODViMzBlZWVjZTk3ZDFiNzNjZjQ0OGM3YmEwMCIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjI0NSIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.K3pFOzUwV-aqw7H7Q4DeC30FHZmD0kA3qjSV6awadtiG-Nsmo8IqGZloEuaxShlFPGMayvaNYHMKBqBNR1VJ4w==/live/c6eds/TNT_Sports_HD/SA_Live_dash_enc/TNT_Sports_HD.mpd
 
 
@@ -422,7 +422,7 @@ https://edge-live01-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.ey
 #KODIPROP:inputstream.adaptive.license_key=c502892e037a9f34827147b2b24e42cf:2531bd34bec6c0e8fa4e07aedb261ade
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
-#EXTINF:-1 tvg-id="ESPN PREMIUM.ar" tvg-logo="https://i.imgur.com/V3drnip.png" group-title="Pack Fútbol Argentino", ESPN Premium HD
+#EXTINF:-1 tvg-id="EspnPremium.ar" tvg-logo="https://i.imgur.com/V3drnip.png" group-title="Pack Fútbol Argentino", ESPN Premium HD
 https://edge-live01-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4NDMxNDQyIiwic2lwIjoiMTgxLjEyNC4xMjguMTQ3IiwicGF0aCI6Ii9saXZlL2MzZWRzL0VTUE4zL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiJhZjIzZWZkMGZmYTYxMTkwIiwic2Vzc2lvbl9pZCI6Ijk4NDg4NWIzMGVlZWNlOTdkMWI3M2NmNDQ4YzdiYTAwLTE3OTgyNTg2NDMtMjc1IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDE4NjYyNDUtLWZsb3c6OTk5OTAwMDAxODY2MjQ1OlAiLCJkZXZpY2VfaWQiOiI5ODQ4ODViMzBlZWVjZTk3ZDFiNzNjZjQ0OGM3YmEwMCIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjI0NSIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.K3pFOzUwV-aqw7H7Q4DeC30FHZmD0kA3qjSV6awadtiG-Nsmo8IqGZloEuaxShlFPGMayvaNYHMKBqBNR1VJ4w==/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_dash_enc/Fox_Sports_Premiun_HD.mpd
 
 #EXTINF:-1 tvg-id="EspnPremium.ar" tvg-logo="https://i.imgur.com/V3drnip.png" group-title="Pack Fútbol Argentino", ESPN Premium (Directv)
