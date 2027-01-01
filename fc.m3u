@@ -559,7 +559,7 @@ https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.e
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
 https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk0MDY0OTk4Iiwic2lwIjoiMTgxLjE2Ni4xNzguMTUwIiwicGF0aCI6Ii9saXZlL2M3ZWRzL1RvZG9Ob3RpY2lhcy9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMDFjNWQ3YzhiOTU5YWE3YSIsInNlc3Npb25faWQiOiJhZDFiZjIyM2JiYmJlZjhiZmNmZjg5YTE5ZWE3ZGEwYi0xNzkzODkyMTk4LTM5NiIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAyNzU4MTcwLS1mbG93Ojk5OTkwMDAwMjc1ODE3MDpQIiwiZGV2aWNlX2lkIjoiYWQxYmYyMjNiYmJiZWY4YmZjZmY4OWExOWVhN2RhMGIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTgxLjEyLjM2LjE1MCIsImF1ZCI6IjM0MyIsInNvdXJjZXMiOlsxMDUsODUsMTQ0LDIxMCw4Niw4OF19.IbX99ngY9zB0tnYGkHGkD2xqAKwlH2oZgxcjD2cv6yVfppfem1x-9bjiCQL5u0p2u4P6yT9f7tw1E9Y4TQQ_Rg==/live/c7eds/ESPN3_Uy-Py/SA_Live_dash_enc/ESPN3_Uy-Py.mpd
 
-#EXTINF:-1 tvg-id="2411" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343656/cxuieragbu4epuhxo7in.png" group-title="Deportes",ESPN 🇵🇾
+#EXTINF:-1 tvg-id="ESPN.uy" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343656/cxuieragbu4epuhxo7in.png" group-title="Deportes",ESPN 🇵🇾
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://pqlbatyoaawbhfyldlpw.supabase.co/functions/v1/ESPN_PRY
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.py
@@ -687,7 +687,7 @@ https://edge-live05-mun.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.e
 
 
 
-#EXTINF:-1 tvg-id="GolfChannel.ar" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345398/pjculxryvg0brhyewhoq.png" group-title="Deportes",Golf TV 
+#EXTINF:-1 tvg-id="GolfChannel.uy" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345398/pjculxryvg0brhyewhoq.png" group-title="Deportes",Golf TV 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fdd337296e43e69aefee1bbc4f04e663:d9883167d78827a0ec24dae99e03a3e2
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
